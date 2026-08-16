@@ -1,0 +1,6 @@
+{
+  "name": "SmartVision AZS — ПО Белоруснефть",
+  "description": "Интеллектуальный модуль компьютерного зрения, Zero-Click заправки и промбезопасности для АЗС «Белоруснефть»",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
